@@ -24,7 +24,7 @@ The online HIPAA-compliant application allow users to share PHI securely on the 
  
  <img src="https://github.com/user-attachments/assets/190aa3e7-2a7b-40f1-a73b-e5592feb621b" width="250" height="500"> <br>
   
-**Login to mPHR** <br>
+## Login to mPHR <br>
 
 Signup into your Charm PHR account using a browser. Then follow thsese step to log in to the application. <br>
 
